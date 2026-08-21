@@ -38,5 +38,5 @@ By the end of this lab, you will:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <YOUR-REPOSITORY-URL>
+git clone https://github.com/jd985854/digest-auth-lab.git
 cd digest-auth-lab
